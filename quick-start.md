@@ -24,5 +24,5 @@ base.open(player);
 
 You have now created a base inventory! Here are some important links.
 
-* [Components]()
-* [State]()
+* [Components](https://github.com/Hazebyte/base/wiki/components)
+* [State](https://github.com/Hazebyte/base/wiki/state_and_updates)
