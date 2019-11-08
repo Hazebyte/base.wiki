@@ -1,6 +1,6 @@
 # Installation
 
-* [Getting Started]()
+* [Getting Started](quick-start)
 * [Add base to a Project (Maven/Gradle)]()
 * [Quick Start Guide]()
 
